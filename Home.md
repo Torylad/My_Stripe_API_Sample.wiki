@@ -44,7 +44,7 @@ As a developer using the Stripe API, here is a list of requests and responses yo
 
 #### Request
 
-`GET` operation is possible for this request! The Endpoint for this operation is: 
+`GET` operation is possible only for this request! The Endpoint for this operation is: 
 `{{baseUrl}}/v1/balance`
 
 
@@ -173,7 +173,6 @@ This error indicates that the requested resource could not be found.
 The response may look like this;
 
 `{
-
   "error": {
     "type": "invalid_request_error",
     "message": "No such balance_transaction: ch_invalid_id",
@@ -188,7 +187,6 @@ This error indicates invalid or missing API key in the request header.
 The response may look like this;
 
 `{
-
   "error": {
     "message": "Invalid API Key provided: sk_test_********************0abc", 
     "type": "invalid_request_error"
@@ -231,7 +229,6 @@ The request conflicts with another recent request, often due to using the same i
 The response may look like this;
 
 `{
-
   "error": {
     "message": "Idempotency key conflict. This request was already processed with the same idempotency key.",
     "type": "idempotency_error"
@@ -246,7 +243,6 @@ You're sending requests too frequently, exceeding the API rate limits.
 The response may look like this;
 
 `{
-
   "error": {
     "message": "Too many requests.",
     "type": "rate_limit_error"
@@ -261,7 +257,6 @@ Unexpected issues on Stripe's servers (rare).
 The response may look like this;
 
 `{
-
   "error": {
     "message": "An unexpected error occurred",
     "type": "api_error"
@@ -274,13 +269,6 @@ The response may look like this;
 
 
 
-Customers: Store information about your customers for recurring billing or future payments.
-Payment Intents: Track the entire payment process, from initial authorization to final capture.
-Payment Methods: Represent customer payment instruments like credit cards, bank accounts, etc.
-Refunds: Manage refunds for payments made through Stripe.
-Sources: Represent a variety of payment methods that can be charged or attached to customers.
-
-Disputes: Manage chargebacks and disputes initiated by customers.
 
 
 
