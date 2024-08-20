@@ -36,7 +36,7 @@ Stripe API uses standard HTTP methods (GET, POST, PUT, DELETE) to interact with 
 
 As a developer using the Stripe API, here are a list of request and repsonses you can access;
 
-Balance: You can retrieve information about your Stripe account balance.
+### Balance: You can retrieve information about your Stripe account balance.
 
 #### Requests
 
@@ -69,10 +69,13 @@ Response code: `200 OK`
     ]
 }`
 
-Balance Transactions: Represent individual transactions that contribute to your balance.
+### Balance Transactions: Represent individual transactions that contribute to your balance.
 
+#### Request
 `GET` operation is possible for this request. The Endpoint for this operation is:
 `{{baseUrl}}/v1/balance_transactions`
+
+#### Response
 
 Charges: Represent individual payments made by customers.
 
