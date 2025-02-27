@@ -13,19 +13,20 @@ The Stripe API differs for every account as we release new [versions](https://do
 Ensure you're registered to an account on Stripe.com. After this, you can connect to the stripe API using base URL (https://api.stripe.com/)
 
 ## How to Authenticate the Stripe API
-After registering with Postman, locate the small search bar on the topmost part of the page and type "Stripe Developer." A new space will appear. 
 
-To get started, fork the collection from Stripe's public workspace within Postman. Forking creates a copy of the collection and enables you to perform changes without affecting the original.
+Search for "Stripe Developer" in Postman and fork the collection from Stripe’s public workspace.
 
-On the left hand side of the space, locate "Environment." Then find the "+" icon on the top of the space to create a new environment. A field will immediately appear. You can name the new environment.
+Click “Environment” on the left and select the “+” icon to create a new one.
+Name your environment. 
 
-To fill in this field, open another browsing page and log in to your stripe account. Locate the search bar and type "API keys." Click reveal test keys and copy the secret key. 
+Locate the search bar in your Stripe Api and type "API keys." Click reveal test keys and copy the secret key. 
 
-Enter your Postman workspace and begin to input the fields. For the "variable", input "Secret_key." And for the "current value," paste the secret key you copied from Stripe's website. Then save.
+Enter your Postman workspace and begin to input the fields. For the "variable," input "Secret_key." And for the "current value," paste the secret key you copied from Stripe's website. Then save.
 
-Once again, on the left hand side of the space, click "collection" and select the forked Api. Select "Authorization" from the space that appears. "Auth Type" select "bearer token" from the list of options, and for the Token, input two curl brackets ({{). Select the option for "secret key" that will appear among the list of options. 
+Open the forked API collection, select "Authorization," and choose "Bearer Token" as the auth type.
+Use `{{Secret_key}}` as the token value. 
 
-There are different Authentication types for the Stripe API, Bearer token is the most commonly used. This bearer token looks like this. "Authorization: Bearer sk_test_51PpGZ6JfddYGIw9tNolHYNM1WmsRvxqegPB7X3HJTpEXiv74yFXTad5Z2r25lbsfFuEdUfhKaP4B3ua5f6AJ2LqB00jw5Mb6d3"
+There are different Authentication types for the Stripe API. Bearer token is the most commonly used. This bearer token looks like this. "Authorization: Bearer sk_test_51PpGZ6JfddYGIw9tNolHYNM1WmsRvxqegPB7X3HJTpEXiv74yFXTad5Z2r25lbsfFuEdUfhKaP4B3ua5f6AJ2LqB00jw5Mb6d3"
 
 ## Requests and Responses
 Stripe API requests are sent to specific URLs that represent resources (e.g., https://api.stripe.com/v1/charges to create a charge). 
